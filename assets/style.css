@@ -82,6 +82,7 @@ main{max-width:1240px;margin:0 auto;padding:clamp(32px,5vw,64px) max(5vw,16px)}
 .aprofundar h2{color:var(--branco);margin:0 0 12px;font-size:26px}
 .aprofundar li{color:var(--azul-claro)}
 .aprofundar b{color:var(--branco)}
+.proximo{margin:32px 0 8px;font-weight:600}
 .voltar{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 
 /* Sobre */
